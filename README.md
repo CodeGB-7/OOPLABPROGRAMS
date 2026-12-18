@@ -4,4 +4,5 @@ Repository of all the lab-programs for **OOP's** Java programing lab of Semester
 *Do check the output as some teachers require USN's in their outputs.*
 
 ## Maintainers
-- [@Hambal-cmd](https://github.com/Hambal-cmd)
+
+- [@CodeGB-7](https://github.com/CodeGB-7)
