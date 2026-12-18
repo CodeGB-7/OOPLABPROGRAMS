@@ -5,4 +5,4 @@ Repository of all the lab-programs for **OOP's** Java programing lab of Semester
 
 ## Maintainers
 
-- [@CodeGB-7](https://github.com/CodeGB-7)
+Gaurang Bhardwaj- [@CodeGB-7](https://github.com/CodeGB-7)
